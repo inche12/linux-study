@@ -48,6 +48,7 @@
 | 2026-10-07 | [Kubernetes NFS 실습](2026-10-07/Kubernetes/실습.md) | NFS export·Worker VM 복제·IP 중복·w2 가입 준비·nginx Pod·기존 리소스 조회 및 정리 절차 |
 | 2026-10-08 | [Kubernetes Istio·모니터링 실습](2026-10-08/Kubernetes/실습.md) | ConfigMap·Secret·MariaDB/PVC·HA·Istio·Bookinfo·Gateway·Kiali·Grafana·Exporter |
 | 2026-10-12 | [전체 실습](2026-10-12/실습.md) · [Terraform 목차](Terraform/README.md) | MetalLB·Istio 외부 접속·Prometheus/Grafana·IaC·Windows Terraform·Local Provider 생성/삭제 |
+| 2026-10-30 | [Kubernetes II·kOps 실습](2026-10-30/Kubernetes/실습.md) | kOps HA/Single Master·CloudShell 접근 오류·K9s·ASG Worker 복구·클러스터 삭제·배포 전략·Affinity·Probe |
 
 9월 21일 Kubernetes 내용은 기존 9월 18일 문서의 관련 항목에 병합했다. 날짜별 중복 문서를 만들지 않고 기존 실행 기록과 추가 확인 절차를 구분한다.
 

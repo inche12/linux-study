@@ -42,6 +42,12 @@
 | kube-proxy·MetalLB·LoadBalancer | [10/12 프록시 확인](../2026-10-12/실습.md#section-2) · [MetalLB](../2026-10-12/실습.md#section-3) | iptables 로그·IP 풀·L2Advertisement·ens160 |
 | Istio IngressGateway 외부 접속 | [10/12 Bookinfo](../2026-10-12/실습.md#section-4) · [Worker kubectl 오류](../2026-10-12/실습.md#section-5) | EXTERNAL-IP .200·브라우저 접속 성공·kubeconfig 점검 |
 | Prometheus·Grafana·모니터링 및 알림 | [10/12 NodePort 접속](../2026-10-12/실습.md#section-6) · [대시보드·PromQL](../2026-10-12/실습.md#section-7) | 웹 UI 접근·up 조회·HPA Import와 Slack 알림은 미완료 |
+| kOps HA·Single Master 구축 | [10/30 kOps](../2026-10-30/Kubernetes/실습.md#section-1) · [Single Master](../2026-10-30/Kubernetes/실습.md#section-3) | S3 State Store·Calico·Ready 검증·kubeconfig·alias |
+| CloudShell API 접속 오류·K9s | [10/30 접근 오류](../2026-10-30/Kubernetes/실습.md#section-2) · [K9s](../2026-10-30/Kubernetes/실습.md#section-4) | 공인 IP 변경·접근 허용 목록·터미널 리소스 조회 |
+| Worker ASG 복구·클러스터 삭제 | [10/30 Worker](../2026-10-30/Kubernetes/실습.md#section-5) · [삭제](../2026-10-30/Kubernetes/실습.md#section-6) | 1→0→1·새 노드 Ready·HA 스크립트는 준비만 완료 |
+| 배포 전략·컨트롤러·RollingUpdate | [10/30 배포 이론](../2026-10-30/Kubernetes/실습.md#section-7) | maxSurge·maxUnavailable·Deployment/ReplicaSet 역할 구분 |
+| Scheduler·Taint·Affinity | [10/30 스케줄링](../2026-10-30/Kubernetes/실습.md#section-8) | nodeSelector·Toleration·Node/Pod Affinity·가중치 |
+| Probe·컨테이너 재시작·Pod 재생성 | [10/30 상태 점검](../2026-10-30/Kubernetes/실습.md#section-9) | Liveness/Readiness/Startup·Kubelet과 Controller 역할 |
 
 ## 재사용 YAML
 

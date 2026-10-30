@@ -51,6 +51,10 @@
 | Docker 3-Tier·ALB 3000 포트 연동 | [10/2 컨테이너 확인](../2026-10-02/AWS/실습.md#section-10) · [504 해결](../2026-10-02/AWS/실습.md#section-15) | MySQL·Backend 재시작·/api Health Check·SG |
 | S3 Frontend·CloudFront 두 배포 | [10/2 S3 이전](../2026-10-02/AWS/실습.md#section-17) · [Frontend CDN](../2026-10-02/AWS/실습.md#section-20) · [Backend CDN](../2026-10-02/AWS/실습.md#section-23) | 정적 파일·HTTPS API·Origin Path |
 | 캐시 무효화·최종 DB 조회·정리 | [10/2 Invalidation](../2026-10-02/AWS/실습.md#section-27) · [최종 결과](../2026-10-02/AWS/실습.md#section-28) · [오류 복습](../2026-10-02/AWS/실습.md#section-30) · [종료 점검](../2026-10-02/AWS/실습.md#section-31) | HTML 갱신·Mixed Content·리소스 정리 절차 |
+| kOps·S3 State Store·다중 AZ | [10/30 HA 구축](../2026-10-30/Kubernetes/실습.md#section-1) | Control Plane 3대·Worker 2대·AWS 변경 계획과 적용 |
+| CloudShell IP 변경·API 접근 제한 | [10/30 접속 해결](../2026-10-30/Kubernetes/실습.md#section-2) | /32 허용 목록 갱신·보안 그룹 규칙·prune 점검 |
+| ASG Worker 축소·복구 | [10/30 ASG 실습](../2026-10-30/Kubernetes/실습.md#section-5) | Min/Desired/Max·Terminate 후 재생성·EC2와 Node 상태 구분 |
+| kOps 클러스터 리소스 삭제 | [10/30 종료 기록](../2026-10-30/Kubernetes/실습.md#section-6) | Single Master 삭제 완료·전체 계정 리소스 삭제와 구분 |
 
 ## 기록을 읽을 때
 
