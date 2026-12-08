@@ -2,10 +2,10 @@
 
 ## 분야별 공부 바로가기
 
-| 네트워크 | Docker | Kubernetes | AWS | Terraform |
-|---|---|---|---|---|
-| [네트워크 목차](Network/README.md) | [Docker 목차](Docker/README.md) | [Kubernetes 목차](Kubernetes/README.md) | [AWS 목차](AWS/README.md) | [Terraform 목차](Terraform/README.md) |
-| IP·DNS·라우팅·SSH·패킷 분석 | 이미지·Dockerfile·Volume·Compose | 구축·Pod·Service·배포·RBAC | IAM·EC2·S3·VPC·연결 오류 | IaC·Provider·Local File·State |
+| 네트워크 | Docker | Kubernetes | AWS | Terraform | Azure |
+|---|---|---|---|---|---|
+| [네트워크 목차](Network/README.md) | [Docker 목차](Docker/README.md) | [Kubernetes 목차](Kubernetes/README.md) | [AWS 목차](AWS/README.md) | [Terraform 목차](Terraform/README.md) | [Azure 목차](Azure/README.md) |
+| IP·DNS·라우팅·SSH·패킷 분석 | 이미지·Dockerfile·Volume·Compose | 구축·Pod·Service·배포·RBAC | IAM·EC2·S3·VPC·연결 오류 | IaC·Provider·Local File·State | Entra ID·RBAC·리소스 그룹·VNet |
 
 **날짜별 기록은 실습 원본**, **분야별 폴더는 주제별 학습 목차**다. 분야별 목차에서 관련 날짜의 문서와 예제로 이동한다.
 여러 분야가 섞인 실습은 각 목차에서 같은 원본의 관련 절을 안내한다.
@@ -49,6 +49,7 @@
 | 2026-10-08 | [Kubernetes Istio·모니터링 실습](2026-10-08/Kubernetes/실습.md) | ConfigMap·Secret·MariaDB/PVC·HA·Istio·Bookinfo·Gateway·Kiali·Grafana·Exporter |
 | 2026-10-12 | [전체 실습](2026-10-12/실습.md) · [Terraform 목차](Terraform/README.md) | MetalLB·Istio 외부 접속·Prometheus/Grafana·IaC·Windows Terraform·Local Provider 생성/삭제 |
 | 2026-10-30 | [Kubernetes II·kOps 실습](2026-10-30/Kubernetes/실습.md) | kOps HA/Single Master·CloudShell 접근 오류·K9s·ASG Worker 복구·클러스터 삭제·배포 전략·Affinity·Probe |
+| 2026-12-08 | [Azure 실습](2026-12-08/Azure/실습.md) | Azure 기초·IaC·리소스 관리·Entra ID·IAM/RBAC·VNet·서브넷·비용 점검 |
 
 9월 21일 Kubernetes 내용은 기존 9월 18일 문서의 관련 항목에 병합했다. 날짜별 중복 문서를 만들지 않고 기존 실행 기록과 추가 확인 절차를 구분한다.
 
