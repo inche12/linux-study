@@ -38,3 +38,12 @@ IP·서브네팅 → 라우팅·DNS → SSH·파일 전송 → 패킷 분석 →
 ## 기록 추가 방법
 
 새 실습은 날짜별 폴더에 작성하고 이 표에 주제·링크·관련 절을 추가한다. 내용 수정은 원본에서 한다.
+
+## OpenStack Neutron / OVN 네트워크 실습
+
+| 주제 | 연결 기록 |
+|---|---|
+| Provider Network·Self-service·라우터 | [11/10 OpenStack](../2026-11-10/OpenStack/실습.md) |
+| Flat ext1·SNAT·Floating IP | [11/13 OpenStack](../2026-11-13/OpenStack/실습.md) |
+| ML2/OVN/OVS·netns 장애 | [11/13 OpenStack](../2026-11-13/OpenStack/실습.md) |
+| Controller IP Forwarding·Windows VMnet8 | [11/16 Jenkins 실습](../2026-11-16/OpenStack/실습.md) |
