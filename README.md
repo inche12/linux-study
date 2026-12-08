@@ -2,16 +2,19 @@
 
 ## 분야별 공부 바로가기
 
-| 네트워크 | Docker | Kubernetes | AWS | Terraform | Azure |
+| 네트워크 | Docker | Kubernetes | AWS | Terraform | Azure | OpenStack |
 |---|---|---|---|---|---|
-| [네트워크 목차](Network/README.md) | [Docker 목차](Docker/README.md) | [Kubernetes 목차](Kubernetes/README.md) | [AWS 목차](AWS/README.md) | [Terraform 목차](Terraform/README.md) | [Azure 목차](Azure/README.md) |
-| IP·DNS·라우팅·SSH·패킷 분석 | 이미지·Dockerfile·Volume·Compose | 구축·Pod·Service·배포·RBAC | IAM·EC2·S3·VPC·연결 오류 | IaC·Provider·Local File·State | Entra ID·RBAC·리소스 그룹·VNet |
+| [네트워크 목차](Network/README.md) | [Docker 목차](Docker/README.md) | [Kubernetes 목차](Kubernetes/README.md) | [AWS 목차](AWS/README.md) | [Terraform 목차](Terraform/README.md) | [Azure 목차](Azure/README.md) | [OpenStack 목차](OpenStack/README.md) |
+| IP·DNS·라우팅·SSH·패킷 분석 | 이미지·Dockerfile·Volume·Compose | 구축·Pod·Service·배포·RBAC | IAM·EC2·S3·VPC·연결 오류 | IaC·Provider·Local File·State | Entra ID·RBAC·리소스 그룹·VNet | Packstack·Neutron·OVN·Jenkins |
 
 **날짜별 기록은 실습 원본**, **분야별 폴더는 주제별 학습 목차**다. 분야별 목차에서 관련 날짜의 문서와 예제로 이동한다.
 여러 분야가 섞인 실습은 각 목차에서 같은 원본의 관련 절을 안내한다.
 
 새 실습은 계속 날짜별 폴더에 기록하고, 아래 날짜 목차와 해당 분야의 목차에 링크를 추가한다.
 내용 수정은 날짜별 원본에서 하므로 두 곳의 본문을 따로 관리할 필요가 없다.
+
+
+**[OpenStack 목차](OpenStack/README.md)** · Packstack·Keystone·Nova·Neutron·Glance·Cinder·OVN·Jenkins 실습. 다른 분야와 동일하게 날짜별 원본 문서에 연결한다.
 
 ## 날짜별 실습 기록
 
@@ -49,6 +52,10 @@
 | 2026-10-08 | [Kubernetes Istio·모니터링 실습](2026-10-08/Kubernetes/실습.md) | ConfigMap·Secret·MariaDB/PVC·HA·Istio·Bookinfo·Gateway·Kiali·Grafana·Exporter |
 | 2026-10-12 | [전체 실습](2026-10-12/실습.md) · [Terraform 목차](Terraform/README.md) | MetalLB·Istio 외부 접속·Prometheus/Grafana·IaC·Windows Terraform·Local Provider 생성/삭제 |
 | 2026-10-30 | [Kubernetes II·kOps 실습](2026-10-30/Kubernetes/실습.md) | kOps HA/Single Master·CloudShell 접근 오류·K9s·ASG Worker 복구·클러스터 삭제·배포 전략·Affinity·Probe |
+| 2026-11-09 | [OpenStack Packstack 구축](2026-11-09/OpenStack/실습.md) | Controller/OVS 준비, Packstack 설치 오류 및 Horizon |
+| 2026-11-10 | [OpenStack 기초 리소스](2026-11-10/OpenStack/실습.md) | pro1·stack1·int1·route1·CirrOS VM |
+| 2026-11-13 | [OpenStack 네트워크·인증·스토리지](2026-11-13/OpenStack/실습.md) | ext1 Flat·Floating IP·Cinder vol1·Glance·Keystone·OVN |
+| 2026-11-16 | [OpenStack Jenkins](2026-11-16/OpenStack/실습.md) | Ubuntu VM, 아웃바운드, Jenkins TCP 8080, Git·Docker 확인 |
 | 2026-12-08 | [Azure 실습](2026-12-08/Azure/실습.md) | Azure 기초·IaC·리소스 관리·Entra ID·IAM/RBAC·VNet·서브넷·비용 점검 |
 
 9월 21일 Kubernetes 내용은 기존 9월 18일 문서의 관련 항목에 병합했다. 날짜별 중복 문서를 만들지 않고 기존 실행 기록과 추가 확인 절차를 구분한다.
