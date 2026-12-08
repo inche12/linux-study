@@ -16,6 +16,8 @@
 
 **[OpenStack 목차](OpenStack/README.md)** · Packstack·Keystone·Nova·Neutron·Glance·Cinder·OVN·Jenkins 실습. 다른 분야와 동일하게 날짜별 원본 문서에 연결한다.
 
+**[KT Cloud G2 실습 목차](KTCloud/README.md)** · Ansible·Kubespray·HAProxy·DNS 복구·Helm·Argo CD·GitOps 실습을 [2026-11-17](2026-11-17/KTCloud/실습.md) · [2026-11-18](2026-11-18/KTCloud/실습.md) · [2026-11-19](2026-11-19/KTCloud/실습.md) 날짜별로 정리했다.
+
 ## 날짜별 실습 기록
 
 날짜별 폴더에 실습을 정리하며, 필요한 날짜는 오전·오후로 나눈다. 실제 실행 결과와 개념 설명·보충 예시를 구분한다. 8/20~9/7 자료는 강의노트1에서 정리했으며 VMware 설치 과정과 비밀번호·암호 해시는 제외했다.
@@ -56,6 +58,7 @@
 | 2026-11-10 | [OpenStack 기초 리소스](2026-11-10/OpenStack/실습.md) | pro1·stack1·int1·route1·CirrOS VM |
 | 2026-11-13 | [OpenStack 네트워크·인증·스토리지](2026-11-13/OpenStack/실습.md) | ext1 Flat·Floating IP·Cinder vol1·Glance·Keystone·OVN |
 | 2026-11-16 | [OpenStack Jenkins](2026-11-16/OpenStack/실습.md) | Ubuntu VM, 아웃바운드, Jenkins TCP 8080, Git·Docker 확인 |
+| 2026-11-17~19 | [KTCloud 11/17](2026-11-17/KTCloud/실습.md) · [11/18](2026-11-18/KTCloud/실습.md) · [11/19](2026-11-19/KTCloud/실습.md) | G2 VM 6대·Ansible·Kubespray·HAProxy·DNS Loop 복구·Helm·Argo CD·NodePort·NAT·Git |
 | 2026-12-08 | [Azure 실습](2026-12-08/Azure/실습.md) | Azure 기초·IaC·리소스 관리·Entra ID·IAM/RBAC·VNet·서브넷·비용 점검 |
 
 9월 21일 Kubernetes 내용은 기존 9월 18일 문서의 관련 항목에 병합했다. 날짜별 중복 문서를 만들지 않고 기존 실행 기록과 추가 확인 절차를 구분한다.
