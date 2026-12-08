@@ -33,3 +33,8 @@
 
 컨테이너 이미지를 여러 노드에서 운영하는 내용은 [Kubernetes 목차](../Kubernetes/README.md)로 이어진다.
 새 실습은 날짜별 원본에 작성하고 이 목차에 링크를 추가한다. 명령의 실습용 설정과 운영 권장사항은 원문을 기준으로 구분한다.
+
+## OpenStack Jenkins CI/CD 연계
+
+- [11/16 OpenStack Jenkins·Git·Docker](../2026-11-16/OpenStack/실습.md): Git 2.43.0 확인 및 Docker 설치 스크립트 시작 기록. **Docker 동작 검증은 아직 미완료**.
+- Jenkins는 강의의 CI/CD 서버이고 Docker는 이미지 빌드·컨테이너 실행 도구이다.
