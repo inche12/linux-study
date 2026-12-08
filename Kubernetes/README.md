@@ -70,3 +70,10 @@
 - Canary 실제 트래픽 측정 및 일부 검증 명령은 완료 기록이 없다. 통합 노트 17절을 함께 읽는다.
 
 새 실습은 날짜별 원본에 기록하고 이 목차의 관련 항목에 연결한다.
+
+## KT Cloud G2 Kubernetes 실습 (2026-11-17~19)
+
+- [KT Cloud 전체 목차](../KTCloud/README.md)
+- [Kubespray 5노드 및 HAProxy](../2026-11-17/KTCloud/실습.md)
+- [CoreDNS / NodeLocal DNSCache 순환 오류 복구](../KTCloud/troubleshooting.md)
+- [Helm · Argo CD 설치와 NodePort/NAT](../KTCloud/argocd.md)
