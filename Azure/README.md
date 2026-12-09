@@ -15,9 +15,19 @@ Azure 기초 → 리소스 관리 → Entra ID → IAM/RBAC → VNet 순서로 �
 | Azure IAM·RBAC·사용자 지정 역할 | [12/8 실습](../2026-12-08/Azure/실습.md) | 5절 |
 | VNet·Subnet·CIDR | [12/8 실습](../2026-12-08/Azure/실습.md) | 6절 |
 | 비용·종료 점검 | [12/8 실습](../2026-12-08/Azure/실습.md) | 7절 |
+| VM·NIC·NSG | [12/9 실습](../2026-12-09/Azure/실습.md) | 1절 |
+| Nginx·HTTP | [12/9 실습](../2026-12-09/Azure/실습.md) | 2절 |
+| Managed Disk·GPT·XFS·mount | [12/9 실습](../2026-12-09/Azure/실습.md) | 3절 |
+| Storage Account·Blob | [12/9 실습](../2026-12-09/Azure/실습.md) | 4절 |
+| Azure Files·Storage Explorer | [12/9 실습](../2026-12-09/Azure/실습.md) | 5절 |
+| Queue Storage·TTL | [12/9 실습](../2026-12-09/Azure/실습.md) | 6절 |
+| Azure CLI·Cloud Shell·Advisor (Mission 11) | [12/9 실습](../2026-12-09/Azure/실습.md) | 7절 |
+| ARM Quickstart·Docker (Mission 09) | [12/9 실습](../2026-12-09/Azure/실습.md) | 8절 |
+| VM 할당 해제·비용 관리 | [12/9 실습](../2026-12-09/Azure/실습.md) | 9절 |
 
 ## 날짜별 실습
 
 | 날짜 | 기록 | 주요 내용 |
 |---|---|---|
 | 2026-12-08 | [Azure 실습](../2026-12-08/Azure/실습.md) | Azure 기본 구조·IaC·리소스 관리·Entra ID·RBAC·VNet·비용 점검 |
+| 2026-12-09 | [Azure 실습](../2026-12-09/Azure/실습.md) | VM·Nginx·Managed Disk·Storage·CLI·ARM·비용 관리 |
