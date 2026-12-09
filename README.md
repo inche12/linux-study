@@ -60,6 +60,7 @@
 | 2026-11-16 | [OpenStack Jenkins](2026-11-16/OpenStack/실습.md) | Ubuntu VM, 아웃바운드, Jenkins TCP 8080, Git·Docker 확인 |
 | 2026-11-17~19 | [KTCloud 11/17](2026-11-17/KTCloud/실습.md) · [11/18](2026-11-18/KTCloud/실습.md) · [11/19](2026-11-19/KTCloud/실습.md) | G2 VM 6대·Ansible·Kubespray·HAProxy·DNS Loop 복구·Helm·Argo CD·NodePort·NAT·Git |
 | 2026-12-08 | [Azure 실습](2026-12-08/Azure/실습.md) | Azure 기초·IaC·리소스 관리·Entra ID·IAM/RBAC·VNet·서브넷·비용 점검 |
+| 2026-12-09 | [Azure 실습](2026-12-09/Azure/실습.md) | VM·Nginx·Managed Disk·Blob·Files·Queue·Storage Explorer·CLI Mission 11·ARM Mission 09·비용 관리 |
 
 9월 21일 Kubernetes 내용은 기존 9월 18일 문서의 관련 항목에 병합했다. 날짜별 중복 문서를 만들지 않고 기존 실행 기록과 추가 확인 절차를 구분한다.
 
