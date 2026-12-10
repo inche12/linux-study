@@ -1,0 +1,11 @@
+flowchart LR
+ PC[관리자 PC] -->|RDP 3389| FR
+ subgraph VNet[vnet-hello-jpe]
+ subgraph Front[10.25.1.0/24]
+ FR[Windows FR1]
+ end
+ subgraph Backend[10.25.11.0/24]
+ BE[Linux BE1 10.25.11.5]
+ end
+ FR -->|HTTP 80 검증 완료| BE
+ end
