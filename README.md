@@ -18,6 +18,8 @@
 
 **[KT Cloud G2 실습 목차](KTCloud/README.md)** · Ansible·Kubespray·HAProxy·DNS 복구·Helm·Argo CD·GitOps 실습을 [2026-11-17](2026-11-17/KTCloud/실습.md) · [2026-11-18](2026-11-18/KTCloud/실습.md) · [2026-11-19](2026-11-19/KTCloud/실습.md) 날짜별로 정리했다.
 
+**[KT Cloud 현직자 특강 (12/11)](2026-12-11/KTCloud/현직자-강의.md)** · AI 발표자료 설계, 멀티클라우드·Cloud Native, Kubernetes 비용 최적화 및 거버넌스/FinOps.
+
 ## 날짜별 실습 기록
 
 날짜별 폴더에 실습을 정리하며, 필요한 날짜는 오전·오후로 나눈다. 실제 실행 결과와 개념 설명·보충 예시를 구분한다. 8/20~9/7 자료는 강의노트1에서 정리했으며 VMware 설치 과정과 비밀번호·암호 해시는 제외했다.
@@ -62,6 +64,7 @@
 | 2026-12-08 | [Azure 실습](2026-12-08/Azure/실습.md) | Azure 기초·IaC·리소스 관리·Entra ID·IAM/RBAC·VNet·서브넷·비용 점검 |
 | 2026-12-09 | [Azure 실습](2026-12-09/Azure/실습.md) | VM·Nginx·Managed Disk·Blob·Files·Queue·Storage Explorer·CLI Mission 11·ARM Mission 09·비용 관리 |
 | 2026-12-10 | [Azure 실습](2026-12-10/Azure/실습.md) | NAT Gateway·Application Gateway·ARM 스크립트·NIC 서브넷 이동·VMSS·Scale-in·비용 관리 |
+| 2026-12-11 | [Azure 실습](2026-12-11/Azure/실습.md) · [KT Cloud 현직자 강의](2026-12-11/KTCloud/현직자-강의.md) | Windows VMSS·L4 LB·RDP·디스크/IIS 초기화 검증·비용 정리, AI PPT·Multi-Active·Cloud Native/Agnostic·Kubernetes Autoscaling·FinOps |
 
 9월 21일 Kubernetes 내용은 기존 9월 18일 문서의 관련 항목에 병합했다. 날짜별 중복 문서를 만들지 않고 기존 실행 기록과 추가 확인 절차를 구분한다.
 

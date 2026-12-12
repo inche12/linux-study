@@ -48,6 +48,9 @@
 | 배포 전략·컨트롤러·RollingUpdate | [10/30 배포 이론](../2026-10-30/Kubernetes/실습.md#section-7) | maxSurge·maxUnavailable·Deployment/ReplicaSet 역할 구분 |
 | Scheduler·Taint·Affinity | [10/30 스케줄링](../2026-10-30/Kubernetes/실습.md#section-8) | nodeSelector·Toleration·Node/Pod Affinity·가중치 |
 | Probe·컨테이너 재시작·Pod 재생성 | [10/30 상태 점검](../2026-10-30/Kubernetes/실습.md#section-9) | Liveness/Readiness/Startup·Kubelet과 Controller 역할 |
+| p95·Requests/Limits·권고 자원 | [12/11 현직자 강의](../2026-12-11/KTCloud/현직자-강의.md) | 6절: 비용과 서비스 특성 |
+| HPA·VPA·CA·PDB·Drain·Node Pool | [12/11 현직자 강의](../2026-12-11/KTCloud/현직자-강의.md) | 7~8절: 비용·가용성·오토스케일링 |
+| Quota·LimitRange·Namespace Cost Allocation | [12/11 현직자 강의](../2026-12-11/KTCloud/현직자-강의.md) | 9~11절: 자원·비용 거버넌스 |
 
 ## 재사용 YAML
 

@@ -55,6 +55,7 @@
 | CloudShell IP 변경·API 접근 제한 | [10/30 접속 해결](../2026-10-30/Kubernetes/실습.md#section-2) | /32 허용 목록 갱신·보안 그룹 규칙·prune 점검 |
 | ASG Worker 축소·복구 | [10/30 ASG 실습](../2026-10-30/Kubernetes/실습.md#section-5) | Min/Desired/Max·Terminate 후 재생성·EC2와 Node 상태 구분 |
 | kOps 클러스터 리소스 삭제 | [10/30 종료 기록](../2026-10-30/Kubernetes/실습.md#section-6) | Single Master 삭제 완료·전체 계정 리소스 삭제와 구분 |
+| FinOps·On-Demand/약정/Spot·유휴 리소스·태깅·예산 | [12/11 현직자 강의](../2026-12-11/KTCloud/현직자-강의.md) | 5, 8, 10~11절: 비용 최적화와 운영 거버넌스 (강의/보충) |
 
 ## 기록을 읽을 때
 

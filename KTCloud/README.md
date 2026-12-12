@@ -26,3 +26,8 @@ KT Cloud 기반 Rocky Linux VM, Ansible, Kubespray, HAProxy, Kubernetes, Helm, A
 - 보안: 외부 접근은 관리자 IP로 제한. 클러스터 버전·보안 패치의 운영 적합성 별도 검토.
 
 출처: [KT Cloud 강의노트](https://docs.google.com/document/d/1kt7Jmt5BQh7kqWJA5OyUUVYIQ13fhElUBzEkJ19mP8I/edit) + 직접 공유된 실행 로그(2026-11-17~19).
+
+## 현직자 특강 (2026-12-11)
+
+- [AI 활용 PPT·클라우드 네이티브·Cloud-Agnostic·FinOps](../2026-12-11/KTCloud/현직자-강의.md) — 강의 학습 기록, 구현 및 측정 전 보충 예시 구분.
+- [같은 날 Azure 실습](../2026-12-11/Azure/실습.md) — VMSS·L4 LB·Windows 디스크/IIS 초기화 검증.
