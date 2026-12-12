@@ -1,0 +1,11 @@
+flowchart LR
+  Client[HTTP Client] -->|TCP 80| LB[Azure L4 Load Balancer]
+  subgraph VMSS[Windows VMSS - 2 instances]
+    A[Instance 0]
+    B[Instance 1]
+  end
+  LB -. backend pool configuration .-> A
+  LB -. backend pool configuration .-> B
+  LB -. health probe .-> A
+  LB -. health probe .-> B
+  Monitor[Azure Monitor Autoscale] -->|Desired capacity| VMSS

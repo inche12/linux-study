@@ -1,5 +1,11 @@
 # linux-study — KT CLOUD 실습 기록
 
+## 기록 표준 및 AI 인수인계
+
+- [포트폴리오 기록 표준·공통 프롬프트](PORTFOLIO-HANDOVER.md) — 다른 채팅/AI에서도 같은 구조로 기록하는 방법
+- [AGENTS.md](AGENTS.md) — 코드·문서 편집 시 우선 확인할 작업 지침
+- [12/11 포트폴리오 요약](2026-12-11/README.md) — 실제 확인된 Azure 결과와 강의 학습, 별도 산출물 적용 예시
+
 ## 분야별 공부 바로가기
 
 | 네트워크 | Docker | Kubernetes | AWS | Terraform | Azure | OpenStack |
