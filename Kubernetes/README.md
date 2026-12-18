@@ -52,6 +52,8 @@
 | HPA·VPA·CA·PDB·Drain·Node Pool | [12/11 현직자 강의](../2026-12-11/KTCloud/현직자-강의.md) | 7~8절: 비용·가용성·오토스케일링 |
 | Quota·LimitRange·Namespace Cost Allocation | [12/11 현직자 강의](../2026-12-11/KTCloud/현직자-강의.md) | 9~11절: 자원·비용 거버넌스 |
 
+| ResourceQuota·LimitRange·운영 최적화·보안 | [12/16 실습](../2026-12-16/Kubernetes/실습.md) | 자원 정책 검증·Istio 중지·hostPort·SecurityContext |
+
 ## 재사용 YAML
 
 - [Deployment 예제](../2026-09-18/Kubernetes/examples/deployment-example.yaml)
