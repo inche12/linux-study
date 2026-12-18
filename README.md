@@ -72,6 +72,8 @@
 | 2026-12-10 | [Azure 실습](2026-12-10/Azure/실습.md) | NAT Gateway·Application Gateway·ARM 스크립트·NIC 서브넷 이동·VMSS·Scale-in·비용 관리 |
 | 2026-12-11 | [Azure 실습](2026-12-11/Azure/실습.md) · [KT Cloud 현직자 강의](2026-12-11/KTCloud/현직자-강의.md) | Windows VMSS·L4 LB·RDP·디스크/IIS 초기화 검증·비용 정리, AI PPT·Multi-Active·Cloud Native/Agnostic·Kubernetes Autoscaling·FinOps |
 
+| 2026-12-16 | [Kubernetes II 실습](2026-12-16/Kubernetes/실습.md) | ResourceQuota·LimitRange·Istio 중지·백업 검증·Ingress·SecurityContext |
+
 9월 21일 Kubernetes 내용은 기존 9월 18일 문서의 관련 항목에 병합했다. 날짜별 중복 문서를 만들지 않고 기존 실행 기록과 추가 확인 절차를 구분한다.
 
 기존 셸 스크립트와 예제 데이터는 저장소 루트에 유지한다. 강의노트의 전체 Word 원본은 업로드하지 않고 날짜별 정리본을 제공한다.
