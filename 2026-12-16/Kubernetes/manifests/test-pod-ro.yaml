@@ -1,0 +1,19 @@
+# Reproduction example; execution not verified.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: test-pod-ro
+spec:
+  containers:
+  - name: test
+    image: busybox
+    command: ["/bin/sleep", "1000"]
+    securityContext:
+      readOnlyRootFilesystem: true
+    volumeMounts:
+    - name: test-vol
+      mountPath: /vol
+      readOnly: false
+  volumes:
+  - name: test-vol
+    emptyDir: {}
