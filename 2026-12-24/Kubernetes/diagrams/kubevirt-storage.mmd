@@ -1,0 +1,28 @@
+flowchart TB
+  subgraph CL["VMware Ubuntu / Kubernetes 3노드 · Ready 확인"]
+    subgraph M["master1 · .160"]
+      API["Control Plane"]
+      NFS["NFS · /share/nfs"]
+    end
+    subgraph W1["w1 · .161"]
+      LA["virt-launcher testvm · Running 확인"]
+      Q["QEMU 소프트웨어 에뮬레이션"]
+      CIR["CirrOS · console 확인"]
+      LA --> Q --> CIR
+    end
+    subgraph W2["w2 · .162"]
+      IMP["Fedora importer · ContainerCreating 관찰"]
+    end
+    SC["default StorageClass nfs-csi"]
+    CSI["NFS CSI Controller / Node · Running"]
+    DV["DataVolume fedora · create 성공"]
+    PVC["Fedora PVC/PV · Bound 미확인"]
+    API --> SC --> CSI --> NFS
+    API --> DV -.-> PVC
+    CSI -.-> PVC
+    DV --> IMP
+    IMP -.->|"OS disk 기록 · 완료 미확인"| NFS
+  end
+  FED["Fedora 43 qcow2 · HTTP 소스"]
+  FED -.-> IMP
+  PVC -.->|"다음 실습: VM 연결 · 미확인"| NEW["Fedora VM · 미생성"]

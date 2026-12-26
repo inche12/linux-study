@@ -1,0 +1,17 @@
+# 개인 cat 출력/적용 성공.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: net-2
+  namespace: db
+spec:
+  podSelector:
+    matchLabels:
+      run: db
+  ingress:
+  - from:
+    - namespaceSelector:
+        matchLabels:
+          ns: front-end
+    ports:
+    - port: 80

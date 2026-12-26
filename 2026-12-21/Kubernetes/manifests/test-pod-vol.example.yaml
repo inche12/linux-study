@@ -1,0 +1,31 @@
+# 재현용으로 구성한 예시: 실제 id/ls 출력 기준, 원본 전체 YAML 미확인.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: test-pod-vol
+spec:
+  securityContext:
+    fsGroup: 1000
+    supplementalGroups: [2000, 5000]
+  containers:
+  - name: test1
+    image: busybox
+    command: ["/bin/sleep", "1000"]
+    securityContext:
+      runAsUser: 1001
+      runAsGroup: 0
+    volumeMounts:
+    - name: test-vol
+      mountPath: /vol
+  - name: test2
+    image: busybox
+    command: ["/bin/sleep", "1000"]
+    securityContext:
+      runAsUser: 1002
+      runAsGroup: 0
+    volumeMounts:
+    - name: test-vol
+      mountPath: /vol
+  volumes:
+  - name: test-vol
+    emptyDir: {}

@@ -1,0 +1,15 @@
+# 강의 화면 기반 예제. 사용자는 복사/편집했으나 실제 적용 및 검증 미확인.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: net-2-all-pod
+  namespace: db
+spec:
+  podSelector: {}
+  ingress:
+  - from:
+    - namespaceSelector:
+        matchLabels:
+          ns: front-end
+    ports:
+    - port: 80

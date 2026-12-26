@@ -71,8 +71,10 @@
 | 2026-12-09 | [Azure 실습](2026-12-09/Azure/실습.md) | VM·Nginx·Managed Disk·Blob·Files·Queue·Storage Explorer·CLI Mission 11·ARM Mission 09·비용 관리 |
 | 2026-12-10 | [Azure 실습](2026-12-10/Azure/실습.md) | NAT Gateway·Application Gateway·ARM 스크립트·NIC 서브넷 이동·VMSS·Scale-in·비용 관리 |
 | 2026-12-11 | [Azure 실습](2026-12-11/Azure/실습.md) · [KT Cloud 현직자 강의](2026-12-11/KTCloud/현직자-강의.md) | Windows VMSS·L4 LB·RDP·디스크/IIS 초기화 검증·비용 정리, AI PPT·Multi-Active·Cloud Native/Agnostic·Kubernetes Autoscaling·FinOps |
-
 | 2026-12-16 | [Kubernetes II 실습](2026-12-16/Kubernetes/실습.md) | ResourceQuota·LimitRange·Istio 중지·백업 검증·Ingress·SecurityContext |
+| 2026-12-21 | [Kubernetes 보안 실습](2026-12-21/Kubernetes/실습.md) | SecurityContext·fsGroup·read-only rootfs·PSS/PSA·kube-bench 17/2/40·Trivy |
+| 2026-12-22 | [Kubernetes NetworkPolicy](2026-12-22/Kubernetes/실습.md) | Namespace 라벨·default deny·Pod/Namespace selector·curl 차단 및 허용 검증 |
+| 2026-12-24 | [KubeVirt 3노드·NFS CSI·CDI](2026-12-24/Kubernetes/실습.md) | kubeadm·Calico·NFS·KVM 미지원/QEMU·CirrOS·Helm·SC·Fedora OS 디스크 import 시작 |
 
 9월 21일 Kubernetes 내용은 기존 9월 18일 문서의 관련 항목에 병합했다. 날짜별 중복 문서를 만들지 않고 기존 실행 기록과 추가 확인 절차를 구분한다.
 

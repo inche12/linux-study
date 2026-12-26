@@ -1,0 +1,18 @@
+flowchart LR
+  subgraph FE["front-end namespace"]
+    C1["client1"]
+    W1["webapp1"]
+    W2["webapp2"]
+  end
+  subgraph DE["default namespace"]
+    C2["client2"]
+  end
+  subgraph DB["db namespace"]
+    D1["db · nginx"]
+    D2["db2"]
+    C3["client3"]
+  end
+  C1 -->|"net-1 TCP 80 · 응답 확인"| W1
+  C1 -->|"net-2 TCP 80 · 응답 확인"| D1
+  C2 -.->|"all-deny 단계 · timeout 확인"| W1
+  C1 -.->|"db2 확장 정책 미검증"| D2

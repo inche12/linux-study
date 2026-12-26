@@ -51,17 +51,29 @@
 | p95·Requests/Limits·권고 자원 | [12/11 현직자 강의](../2026-12-11/KTCloud/현직자-강의.md) | 6절: 비용과 서비스 특성 |
 | HPA·VPA·CA·PDB·Drain·Node Pool | [12/11 현직자 강의](../2026-12-11/KTCloud/현직자-강의.md) | 7~8절: 비용·가용성·오토스케일링 |
 | Quota·LimitRange·Namespace Cost Allocation | [12/11 현직자 강의](../2026-12-11/KTCloud/현직자-강의.md) | 9~11절: 자원·비용 거버넌스 |
-
 | ResourceQuota·LimitRange·운영 최적화·보안 | [12/16 실습](../2026-12-16/Kubernetes/실습.md) | 자원 정책 검증·Istio 중지·hostPort·SecurityContext |
+| SecurityContext·fsGroup·read-only rootfs | [12/21 공유 볼륨](../2026-12-21/Kubernetes/실습.md#section-3) · [파일시스템](../2026-12-21/Kubernetes/실습.md#section-4) | UID/GID·setgid·ro/rw 마운트 검증 |
+| Pod 보안·CIS·이미지 검사 | [12/21 PSA](../2026-12-21/Kubernetes/실습.md#section-5) · [kube-bench](../2026-12-21/Kubernetes/실습.md#section-6) · [Trivy](../2026-12-21/Kubernetes/실습.md#section-7) | PSS/PSA·Gatekeeper·CIS 17 PASS/2 FAIL/40 WARN·스캔 해석 |
+| NetworkPolicy·Default deny·선택 허용 | [12/22 원리](../2026-12-22/Kubernetes/실습.md#section-3) · [검증 매트릭스](../2026-12-22/Kubernetes/실습.md#section-7) | ingress, podSelector, namespaceSelector, HTTP 차단/복구 |
+| 신규 3노드 kubeadm·Calico | [12/24 구축](../2026-12-24/Kubernetes/실습.md#section-2) · [Worker join](../2026-12-24/Kubernetes/실습.md#section-3) | master1/w1/w2 Ready·Pod CIDR·인증정보 제외 |
+| NFS 파일 공유·KVM/QEMU·KubeVirt | [12/24 NFS](../2026-12-24/Kubernetes/실습.md#section-4) · [가상화 진단](../2026-12-24/Kubernetes/실습.md#section-5) · [CirrOS VM](../2026-12-24/Kubernetes/실습.md#section-7) | hosts 수정·서버/워커 공유 검증·에뮬레이션·console |
+| Helm NFS CSI·default SC·CDI DataVolume | [12/24 CSI](../2026-12-24/Kubernetes/실습.md#section-8) · [SC](../2026-12-24/Kubernetes/실습.md#section-9) · [Fedora 디스크](../2026-12-24/Kubernetes/실습.md#section-10) | root kubeconfig·CSI 3노드·동적 PV·import 시작, 완료 미확인 |
 
 ## 재사용 YAML
 
 - [Deployment 예제](../2026-09-18/Kubernetes/examples/deployment-example.yaml)
 - [컨테이너 두 개를 가진 Pod 예제](../2026-09-18/Kubernetes/examples/pod-two-containers.yaml)
+- [12/21 읽기 전용 Pod](../2026-12-21/Kubernetes/manifests/test-pod-ro.yaml) · [공유 볼륨 재현](../2026-12-21/Kubernetes/manifests/test-pod-vol.example.yaml)
+- [12/22 기본 차단 예제](../2026-12-22/Kubernetes/manifests/net-default.example.yaml) · [net-1](../2026-12-22/Kubernetes/manifests/net-1.yaml) · [net-2](../2026-12-22/Kubernetes/manifests/net-2.yaml)
+- [12/24 CirrOS VM](../2026-12-24/Kubernetes/manifests/vm.yaml) · [NFS SC 재현](../2026-12-24/Kubernetes/manifests/nfs-storageclass.example.yaml) · [Fedora DV](../2026-12-24/Kubernetes/manifests/dv_fedora.yml)
 
 예제는 기존 위치의 파일을 연결한다. 실제 적용 전 현재 리소스·이미지·네임스페이스와 문서의 전제 조건을 확인한다.
 
 ## 오류와 확인 범위
+
+- 12/24 Fedora DV 생성 및 importer 준비 단계까지 확인했으며 실제 디스크 import 완료·Fedora VM 부팅은 미확인이다. CirrOS testvm 부팅 및 NFS 파일 공유는 검증했다.
+- 12/22는 all-deny 후 두 연결 차단, net-1/2로 각 허용 경로 성공 확인. 확장 정책 net-2-all-pod의 적용 및 전체 매트릭스는 미확인.
+- 12/21 kube-bench Job 완료 및 점검 결과(FAIL 2)는 확인했으나 교정 후 재스캔 및 본인 Trivy 전체 결과는 미확인이다.
 
 - 10/12에는 MetalLB IP를 통한 Istio Bookinfo 접속을 확인했다. IPVS 전환·DHCP 풀 충돌 여부·HPA 대시보드 Import·Slack 알림 발송은 미확인이다.
 

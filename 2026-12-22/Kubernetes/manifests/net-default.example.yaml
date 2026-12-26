@@ -1,0 +1,11 @@
+# 재현용 ingress-only default deny. 실제 원본 전문은 미확인.
+# kubectl create -f ... -n <검토한 실습 Namespace> : 정책 적용 시 통신 중단 가능.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: all-deny
+spec:
+  podSelector: {}
+  policyTypes:
+  - Ingress
+  ingress: []

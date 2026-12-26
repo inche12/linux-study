@@ -21,6 +21,9 @@ IP·서브네팅 → 라우팅·DNS → SSH·파일 전송 → 패킷 분석 →
 | Wireshark·TCP·HTTP | [9/14 패킷 분석](../2026-09-14/패킷%20분석.md) | ICMP·IPv4/IPv6·TCP 연결과 종료·MSS |
 | 컨테이너 네트워크 | [9/17 실습](../2026-09-17/실습.md) | 3~5절: Bridge·Compose·복수 네트워크 |
 | Kubernetes 서비스 연결 | [9/18·21 통합 노트](../2026-09-18/Kubernetes/실습.md) | 4절: Pod IP·Service·NodePort·kube-proxy |
+| Kubernetes NetworkPolicy·동서 트래픽 | [12/22 NetworkPolicy](../2026-12-22/Kubernetes/실습.md#section-3) · [검증 매트릭스](../2026-12-22/Kubernetes/실습.md#section-7) | default deny·selector·TCP 80 및 timeout/허용 재검증 |
+| NFS 서버/클라이언트·hosts 이름 해석 | [12/24 NFS](../2026-12-24/Kubernetes/실습.md#section-4) | 사설 IP 재배치, 기존 hostname 오매핑 수정, 교차 파일 읽기/쓰기 |
+| KubeVirt VM 네트워크 | [12/24 CirrOS](../2026-12-24/Kubernetes/실습.md#section-7) | pod network masquerade, Pod IP와 게스트 IP 구분 |
 | AWS VPC·서브넷·IGW·NAT | [9/23 AWS](../2026-09-23/AWS/실습.md#10) | 10~11절: 경로와 VPC 설계 |
 
 ## 연결 오류 복습

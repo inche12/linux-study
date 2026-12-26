@@ -1,0 +1,16 @@
+# 강의 화면의 YAML 내용. 개인 실습에서 front-end 적용 및 HTTP 응답 확인.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: net-1
+spec:
+  podSelector:
+    matchLabels:
+      app: webapp1
+  ingress:
+  - from:
+    - podSelector:
+        matchLabels:
+          run: client1
+    ports:
+    - port: 80

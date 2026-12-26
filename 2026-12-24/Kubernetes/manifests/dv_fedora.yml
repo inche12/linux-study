@@ -1,0 +1,14 @@
+# 본인 cat 출력 설정; create 성공, OS 디스크 import 완료 미확인.
+# Fedora URL은 당시 확인한 파일 경로. 이후 미러 이동 여부 재확인 필요.
+apiVersion: cdi.kubevirt.io/v1beta1
+kind: DataVolume
+metadata:
+  name: fedora
+spec:
+  storage:
+    resources:
+      requests:
+        storage: 5Gi
+  source:
+    http:
+      url: "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Cloud/x86_64/images/Fedora-Cloud-Base-Generic-43-1.6.x86_64.qcow2"

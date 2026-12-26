@@ -1,0 +1,19 @@
+# 개인 cat 출력 기준. test-pod-cap.yaml과 같은 이름이므로 동시에 생성하지 말 것.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: test-pod
+spec:
+  containers:
+  - name: test
+    image: busybox
+    command: ["/bin/sleep", "1000"]
+    securityContext:
+      readOnlyRootFilesystem: true
+    volumeMounts:
+    - name: test-vol
+      mountPath: /vol
+      readOnly: false
+  volumes:
+  - name: test-vol
+    emptyDir: {}
