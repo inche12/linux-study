@@ -58,6 +58,9 @@
 | 신규 3노드 kubeadm·Calico | [12/24 구축](../2026-12-24/Kubernetes/실습.md#section-2) · [Worker join](../2026-12-24/Kubernetes/실습.md#section-3) | master1/w1/w2 Ready·Pod CIDR·인증정보 제외 |
 | NFS 파일 공유·KVM/QEMU·KubeVirt | [12/24 NFS](../2026-12-24/Kubernetes/실습.md#section-4) · [가상화 진단](../2026-12-24/Kubernetes/실습.md#section-5) · [CirrOS VM](../2026-12-24/Kubernetes/실습.md#section-7) | hosts 수정·서버/워커 공유 검증·에뮬레이션·console |
 | Helm NFS CSI·default SC·CDI DataVolume | [12/24 CSI](../2026-12-24/Kubernetes/실습.md#section-8) · [SC](../2026-12-24/Kubernetes/실습.md#section-9) · [Fedora 디스크](../2026-12-24/Kubernetes/실습.md#section-10) | root kubeconfig·CSI 3노드·동적 PV·import 시작, 완료 미확인 |
+| VM 장애 진단·CDI 이미지 import·NFS 권한 | [12/28 NAT](../2026-12-28/Kubernetes/실습.md#section-2) · [Fedora 복구](../2026-12-28/Kubernetes/실습.md#section-3) · [Ubuntu DV](../2026-12-28/Kubernetes/실습.md#section-4) | gateway ARP·scratch 오류·mountPermissions·RWX Bound |
+| PVC 기반 VM·cloud-init·QEMU CPU 모델 | [12/28 VM 생성 및 스케줄링](../2026-12-28/Kubernetes/실습.md#section-5) | Fedora 부팅·Ubuntu VM Ready·qemu64 node selector |
+| NodePort·외부 접속·Live Migration | [12/28 HTTP](../2026-12-28/Kubernetes/실습.md#section-6) · [CirrOS](../2026-12-28/Kubernetes/실습.md#section-7) · [Ubuntu](../2026-12-28/Kubernetes/실습.md#section-8) | NodePort 응답·w1→w2·masquerade·마이그레이션 실패/재시도 성공 |
 
 ## 재사용 YAML
 
@@ -66,12 +69,14 @@
 - [12/21 읽기 전용 Pod](../2026-12-21/Kubernetes/manifests/test-pod-ro.yaml) · [공유 볼륨 재현](../2026-12-21/Kubernetes/manifests/test-pod-vol.example.yaml)
 - [12/22 기본 차단 예제](../2026-12-22/Kubernetes/manifests/net-default.example.yaml) · [net-1](../2026-12-22/Kubernetes/manifests/net-1.yaml) · [net-2](../2026-12-22/Kubernetes/manifests/net-2.yaml)
 - [12/24 CirrOS VM](../2026-12-24/Kubernetes/manifests/vm.yaml) · [NFS SC 재현](../2026-12-24/Kubernetes/manifests/nfs-storageclass.example.yaml) · [Fedora DV](../2026-12-24/Kubernetes/manifests/dv_fedora.yml)
+- [12/28 수정 NFS SC](../2026-12-28/Kubernetes/manifests/nfs-storageclass.yaml) · [Ubuntu DV](../2026-12-28/Kubernetes/manifests/dv_ubuntu.yml) · [Fedora VM](../2026-12-28/Kubernetes/manifests/vm1_pvc.example.yml) · [Ubuntu VM masquerade](../2026-12-28/Kubernetes/manifests/vm2_ubuntu.example.yaml) · [라이브 마이그레이션 구성도](../2026-12-28/Kubernetes/diagrams/live-migration.mmd)
 
 예제는 기존 위치의 파일을 연결한다. 실제 적용 전 현재 리소스·이미지·네임스페이스와 문서의 전제 조건을 확인한다.
 
 ## 오류와 확인 범위
 
-- 12/24 Fedora DV 생성 및 importer 준비 단계까지 확인했으며 실제 디스크 import 완료·Fedora VM 부팅은 미확인이다. CirrOS testvm 부팅 및 NFS 파일 공유는 검증했다.
+- 12/28에는 Fedora/Ubuntu DV Succeeded·PVC RWX Bound, CirrOS NodePort HTTP, testvm w1→w2 이동, vm2 masquerade 및 migration 재시도 성공이 확인되었다. vm2 최종 이동 노드 readback·Ubuntu SSH 로그인·이동 중 HTTP 무중단 시간 측정은 미확인. [오류와 해결 과정](../2026-12-28/Kubernetes/실습.md#section-9).
+- 12/24 당시에는 Fedora DV 생성 및 importer 준비 단계까지 확인했고, 실제 import 완료·Fedora VM 부팅은 그날 미확인이었다. CirrOS testvm 부팅 및 NFS 파일 공유는 검증했다. 이어진 완료 기록은 [12/28](../2026-12-28/Kubernetes/실습.md) 참고.
 - 12/22는 all-deny 후 두 연결 차단, net-1/2로 각 허용 경로 성공 확인. 확장 정책 net-2-all-pod의 적용 및 전체 매트릭스는 미확인.
 - 12/21 kube-bench Job 완료 및 점검 결과(FAIL 2)는 확인했으나 교정 후 재스캔 및 본인 Trivy 전체 결과는 미확인이다.
 

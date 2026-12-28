@@ -1,0 +1,50 @@
+# 개인 실행 YAML/변경 내역 기반 정제된 실습 재현본.
+# 실제 SSH 키는 제거. SSH_PUBLIC_KEY_REPLACE_ME를 자신의 공개키 전체로 교체.
+# ssh_pwauth/disable_root는 교육 템플릿 값이며 운영에서는 강화 필요.
+# qemu64는 KVM 미노출인 당시 소프트웨어 에뮬레이션 환경용.
+# 이미 같은 이름 VM 및 사용 중인 PVC가 있으면 이 파일을 그대로 적용하지 말 것.
+apiVersion: kubevirt.io/v1
+kind: VirtualMachine
+metadata:
+  name: vm1
+  namespace: default
+  labels:
+    kubevirt.io/os: linux
+spec:
+  runStrategy: Always
+  template:
+    metadata:
+      labels:
+        kubevirt.io/domain: vm1
+    spec:
+      domain:
+        cpu:
+          model: qemu64
+          cores: 2
+        devices:
+          disks:
+          - disk:
+              bus: virtio
+            name: disk0
+          - cdrom:
+              bus: sata
+              readonly: true
+            name: cloudinitdisk
+        machine:
+          type: q35
+        resources:
+          requests:
+            memory: 1024M
+      volumes:
+      - name: disk0
+        persistentVolumeClaim:
+          claimName: fedora
+      - name: cloudinitdisk
+        cloudInitNoCloud:
+          userData: |
+            #cloud-config
+            hostname: vm1
+            ssh_pwauth: True
+            disable_root: false
+            ssh_authorized_keys:
+            - SSH_PUBLIC_KEY_REPLACE_ME

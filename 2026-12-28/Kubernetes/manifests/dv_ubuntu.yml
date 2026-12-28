@@ -1,0 +1,19 @@
+# 강의 설정 기반 재현; 개인 DV 생성, Succeeded 및 RWX Bound 확인.
+# 신규 import 전 이미지 URL/체크섬 및 용량을 검증할 것.
+apiVersion: cdi.kubevirt.io/v1beta1
+kind: DataVolume
+metadata:
+  name: ubuntu-2404-golden
+  namespace: default
+spec:
+  source:
+    http:
+      url: https://cloud-images.ubuntu.com/releases/noble/release/ubuntu-24.04-server-cloudimg-amd64.img
+  pvc:
+    accessModes:
+      - ReadWriteMany
+    volumeMode: Filesystem
+    storageClassName: nfs-csi
+    resources:
+      requests:
+        storage: 10Gi

@@ -1,0 +1,21 @@
+flowchart TB
+    WIN["Windows host<br/>VMware NAT Service"] --> GW["VMnet8 gateway<br/>192.168.120.2"]
+    GW --- M["master1<br/>192.168.120.160<br/>API / NFS CSI"]
+    GW --- W1["w1<br/>192.168.120.161"]
+    GW --- W2["w2<br/>192.168.120.162"]
+    M --- NFS["NFS: /share/nfs<br/>nfs-csi / RWX / Retain"]
+    F["Fedora DV<br/>Succeeded 100%"] --> NFS
+    U["Ubuntu DV<br/>Succeeded 100%"] --> NFS
+    NFS -. "shared OS disk" .-> W1
+    NFS -. "shared OS disk" .-> W2
+    WIN -->|"HTTP 31829 / SSH 31688"| SVC["NodePort testvm<br/>HTTP 8080 / SSH 22"]
+    SVC --> C1["testvm: w1 before<br/>Running / 172.20.190.71"]
+    C1 -->|"Live Migration Succeeded"| C2["testvm: w2 after<br/>same VMI IP / Ready"]
+    W1 --- C1
+    W2 --- C2
+    W1 --- V2["vm2: Ubuntu<br/>w1 before migration"]
+    V2 --> FIX["bridge → masquerade<br/>LiveMigratable True"]
+    FIX --> FAIL["first migration: Failed<br/>target unschedulable"]
+    FAIL --> LABEL["qemu64 worker labels<br/>re-applied"]
+    LABEL --> OK["second migration: Succeeded<br/>target node readback pending"]
+    W2 --- V1["vm1: Fedora<br/>Running / not migratable"]

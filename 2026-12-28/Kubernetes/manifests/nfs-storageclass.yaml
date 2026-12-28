@@ -1,0 +1,19 @@
+# 12/28 실제 kubectl describe sc nfs-csi 확인값 기반 재구성.
+# 폐쇄 실습망 전용. 기존 SC와 Bound PVC 확인 후 검토할 것.
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: nfs-csi
+  annotations:
+    storageclass.kubernetes.io/is-default-class: "true"
+provisioner: nfs.csi.k8s.io
+parameters:
+  server: 192.168.120.160
+  share: /share/nfs
+  mountPermissions: "1777"
+reclaimPolicy: Retain
+volumeBindingMode: Immediate
+allowVolumeExpansion: true
+mountOptions:
+  - nfsvers=4.1
+  - hard

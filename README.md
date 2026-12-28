@@ -75,6 +75,7 @@
 | 2026-12-21 | [Kubernetes 보안 실습](2026-12-21/Kubernetes/실습.md) | SecurityContext·fsGroup·read-only rootfs·PSS/PSA·kube-bench 17/2/40·Trivy |
 | 2026-12-22 | [Kubernetes NetworkPolicy](2026-12-22/Kubernetes/실습.md) | Namespace 라벨·default deny·Pod/Namespace selector·curl 차단 및 허용 검증 |
 | 2026-12-24 | [KubeVirt 3노드·NFS CSI·CDI](2026-12-24/Kubernetes/실습.md) | kubeadm·Calico·NFS·KVM 미지원/QEMU·CirrOS·Helm·SC·Fedora OS 디스크 import 시작 |
+| 2026-12-28 | [KubeVirt 운영·Live Migration](2026-12-28/Kubernetes/실습.md) | VMware NAT/ARP/DNS 복구·CDI NFS 권한·Fedora/Ubuntu RWX 디스크·VM CPU 스케줄링·NodePort·CirrOS/Ubuntu live migration |
 
 9월 21일 Kubernetes 내용은 기존 9월 18일 문서의 관련 항목에 병합했다. 날짜별 중복 문서를 만들지 않고 기존 실행 기록과 추가 확인 절차를 구분한다.
 
