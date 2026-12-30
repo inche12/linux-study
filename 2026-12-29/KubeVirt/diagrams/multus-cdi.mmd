@@ -1,0 +1,12 @@
+flowchart LR
+  User["Manager GUI / kubectl"] --> Image["Image CR: alpine"]
+  Image -. "URL 확인 후 별도 DV 작성" .-> DV["CDI DataVolume"]
+  Source["HTTP cloud image"] --> Importer["CDI importer"]
+  DV --> Importer --> PVC["alpine-dv: PVC RWX 5Gi"]
+  PVC --> NFS["NFS CSI / NFS"]
+  User --> VM["VM test-vm00"]
+  VM --> VMI["VMI / virt-launcher"]
+  PVC --> VMI
+  VMI --> CNI["Calico: 기본 Pod network"]
+  Multus["Multus DaemonSet: 3/3"] --> NAD["NAD: test-secondary"]
+  NAD -. "등록됨, 실제 NIC 연결 미검증" .-> VMI

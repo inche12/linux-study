@@ -61,6 +61,10 @@
 | VM 장애 진단·CDI 이미지 import·NFS 권한 | [12/28 NAT](../2026-12-28/Kubernetes/실습.md#section-2) · [Fedora 복구](../2026-12-28/Kubernetes/실습.md#section-3) · [Ubuntu DV](../2026-12-28/Kubernetes/실습.md#section-4) | gateway ARP·scratch 오류·mountPermissions·RWX Bound |
 | PVC 기반 VM·cloud-init·QEMU CPU 모델 | [12/28 VM 생성 및 스케줄링](../2026-12-28/Kubernetes/실습.md#section-5) | Fedora 부팅·Ubuntu VM Ready·qemu64 node selector |
 | NodePort·외부 접속·Live Migration | [12/28 HTTP](../2026-12-28/Kubernetes/실습.md#section-6) · [CirrOS](../2026-12-28/Kubernetes/실습.md#section-7) · [Ubuntu](../2026-12-28/Kubernetes/실습.md#section-8) | NodePort 응답·w1→w2·masquerade·마이그레이션 실패/재시도 성공 |
+| Multus·NAD·Manager·Alpine VM | [12/29 KubeVirt](../2026-12-29/KubeVirt/실습.md) | NAT 재복구·Multus 3/3·NAD 등록·Alpine DV 100%·VM Ready |
+| OpenShift SNO·Project·Route·SCC | [12/29 설치](../2026-12-29/OpenShift/실습.md) · [12/30 운영](../2026-12-30/OpenShift/실습.md) | OVN·CLI·Route·Nginx restricted-v2/anyuid 비교 |
+
+가상화/플랫폼 전용 색인: [KubeVirt](../KubeVirt/README.md) · [OpenShift](../OpenShift/README.md).
 
 ## 재사용 YAML
 
@@ -70,6 +74,8 @@
 - [12/22 기본 차단 예제](../2026-12-22/Kubernetes/manifests/net-default.example.yaml) · [net-1](../2026-12-22/Kubernetes/manifests/net-1.yaml) · [net-2](../2026-12-22/Kubernetes/manifests/net-2.yaml)
 - [12/24 CirrOS VM](../2026-12-24/Kubernetes/manifests/vm.yaml) · [NFS SC 재현](../2026-12-24/Kubernetes/manifests/nfs-storageclass.example.yaml) · [Fedora DV](../2026-12-24/Kubernetes/manifests/dv_fedora.yml)
 - [12/28 수정 NFS SC](../2026-12-28/Kubernetes/manifests/nfs-storageclass.yaml) · [Ubuntu DV](../2026-12-28/Kubernetes/manifests/dv_ubuntu.yml) · [Fedora VM](../2026-12-28/Kubernetes/manifests/vm1_pvc.example.yml) · [Ubuntu VM masquerade](../2026-12-28/Kubernetes/manifests/vm2_ubuntu.example.yaml) · [라이브 마이그레이션 구성도](../2026-12-28/Kubernetes/diagrams/live-migration.mmd)
+
+- [12/29 Multus NAD](../2026-12-29/KubeVirt/manifests/test-secondary-nad.yaml) · [Alpine DV](../2026-12-29/KubeVirt/manifests/dv_alpine.yaml) · [12/30 비특권 Nginx 예시](../2026-12-30/OpenShift/manifests/nginx-unprivileged.example.yaml)
 
 예제는 기존 위치의 파일을 연결한다. 실제 적용 전 현재 리소스·이미지·네임스페이스와 문서의 전제 조건을 확인한다.
 

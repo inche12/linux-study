@@ -1,0 +1,37 @@
+# 재현 예시: 12/30 1안에서 확인된 이미지, labels, Service port/targetPort 조합.
+# 원본 전체 Deployment 조회가 없으므로 재구성. 실제 apply는 미실행.
+# 기존 test 프로젝트와 nginx 리소스가 있을 경우 충돌/변경 검토 필요.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx
+  namespace: test
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: nginx
+  template:
+    metadata:
+      labels:
+        app: nginx
+    spec:
+      containers:
+        - name: nginx
+          image: docker.io/nginxinc/nginx-unprivileged:stable
+          ports:
+            - containerPort: 8080
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx
+  namespace: test
+spec:
+  type: ClusterIP
+  selector:
+    app: nginx
+  ports:
+    - port: 80
+      targetPort: 8080
+      protocol: TCP

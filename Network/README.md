@@ -26,6 +26,9 @@ IP·서브네팅 → 라우팅·DNS → SSH·파일 전송 → 패킷 분석 →
 | KubeVirt VM 네트워크 | [12/24 CirrOS](../2026-12-24/Kubernetes/실습.md#section-7) | pod network masquerade, Pod IP와 게스트 IP 구분 |
 | VMware NAT·ARP·DNS 장애 복구 | [12/28 네트워크 장애](../2026-12-28/Kubernetes/실습.md#section-2) | gateway INCOMPLETE·NAT 서비스 재시작·ping/registry 응답 |
 | KubeVirt NodePort·VM 네트워크 바인딩 | [12/28 외부 HTTP](../2026-12-28/Kubernetes/실습.md#section-6) · [masquerade 변경](../2026-12-28/Kubernetes/실습.md#section-8) | 실제 Windows HTTP 응답·bridge/masquerade·virtio·라이브 마이그레이션 |
+| Multus·다중 NIC·IPAM | [12/29 NAD](../2026-12-29/KubeVirt/실습.md#section-4) | 브리지·host-local·다중 노드 통신 미검증 |
+| VMware Bridged·CIDR 충돌·DNS 위임 | [12/29 SNO](../2026-12-29/OpenShift/실습.md#section-2) · [DNS](../2026-12-29/OpenShift/실습.md#section-3) | LAN/NAT 구분·Pod/Service CIDR·팀 Zone |
+| OpenShift DNS/hosts·Route·Service targetPort | [12/30 DNS](../2026-12-30/OpenShift/실습.md#section-2) · [Route](../2026-12-30/OpenShift/실습.md#section-6) · [Nginx](../2026-12-30/OpenShift/실습.md#section-8) | TCP 6443/443·HTTP/Host 라우팅·80→8080 |
 | AWS VPC·서브넷·IGW·NAT | [9/23 AWS](../2026-09-23/AWS/실습.md#10) | 10~11절: 경로와 VPC 설계 |
 
 ## 연결 오류 복습
@@ -39,6 +42,8 @@ IP·서브네팅 → 라우팅·DNS → SSH·파일 전송 → 패킷 분석 →
 | 집 Wi-Fi 실패·핫스팟 성공 | [9/22 SSH 장애 요약](../2026-09-22/AWS/실습.md#ssh-troubleshooting) |
 | VMware gateway ARP 불통·quay.io DNS 실패 | [12/28 NAT 복구](../2026-12-28/Kubernetes/실습.md#section-2) |
 | VM Pod IP 미할당·SSH·migration 대상 스케줄링 | [12/28 VM 진단](../2026-12-28/Kubernetes/실습.md#section-5) · [재시도](../2026-12-28/Kubernetes/실습.md#section-8) |
+| 12/29 NAT 재발·Multus DNS timeout | [NAT 복구](../2026-12-29/KubeVirt/실습.md#section-2) |
+| OpenShift API/Route 이름 NXDOMAIN, 포트 연결은 성공 | [12/30 장애 진단](../2026-12-30/OpenShift/트러블슈팅.md) |
 
 집 네트워크 SSH 장애는 차단 위치가 확정되지 않은 기록이다. 제안한 검사와 실제 성공 결과를 원문에서 구분한다.
 

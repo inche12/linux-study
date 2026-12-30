@@ -1,0 +1,18 @@
+# 실제 생성/100% import 확인. 기존 이름 충돌 및 용량 확인 후 적용.
+apiVersion: cdi.kubevirt.io/v1beta1
+kind: DataVolume
+metadata:
+  name: alpine-dv
+  namespace: default
+spec:
+  source:
+    http:
+      url: "https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.1-x86_64-cloudinit-r0.qcow2"
+  pvc:
+    accessModes:
+      - ReadWriteMany
+    volumeMode: Filesystem
+    storageClassName: nfs-csi
+    resources:
+      requests:
+        storage: 5Gi

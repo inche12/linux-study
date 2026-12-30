@@ -1,0 +1,12 @@
+# Manager Image 실제 조회값 기반. UID, resourceVersion 등 자동 생성 필드 제거.
+apiVersion: kubevirt-manager.io/v1
+kind: Image
+metadata:
+  name: alpine
+  namespace: default
+spec:
+  http:
+    url: https://cdn.alpinelinux.org/v3.25/releases/cloud/alpine-3.25.1-x86_64-cloudinit-r0.qcow2
+  readableDescription: alpine
+  readableName: Alpine 3.25.1
+  type: http

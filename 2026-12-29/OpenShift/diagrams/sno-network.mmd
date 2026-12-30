@@ -1,0 +1,13 @@
+flowchart TD
+  Win["Windows Wi-Fi: 192.168.0.10"] --> LAN["LAN 192.168.0.0/24 / GW .1"]
+  Win --> NAT["VMnet8 NAT 192.168.120.0/24"]
+  NAT --> K8S["기존 KubeVirt 3노드"]
+  LAN --> Bridge["VMnet0 Bridged / Wi-Fi"]
+  Bridge --> SNO["SNO RHCOS: 192.168.0.201"]
+  SNO --> API["API: 6443"]
+  SNO --> Router["Ingress Router: 80/443"]
+  SNO --> Pod["Pod CIDR 10.128.0.0/14"]
+  SNO --> Svc["Service CIDR 172.31.0.0/16"]
+  Parent["팀 부모 DNS NS 위임"] -. "해당 Zone에만 유효" .-> Zone["팀 Hosted Zone"]
+  Zone -. "실제 클러스터 Zone 불일치, 미완료" .-> API
+  Win -. "다음날 hosts 임시 매핑" .-> Router

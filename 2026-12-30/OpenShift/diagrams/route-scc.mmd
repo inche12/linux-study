@@ -1,0 +1,16 @@
+flowchart TD
+  Client["Windows / RHCOS curl"] --> Router["Ingress Router: 80"]
+  Router --> Route["Route: greeter"]
+  Route --> GS["greeter ClusterIP: 8080"]
+  GS --> GP["greeter Pod: 8080 / Quarkus HTML"]
+  subgraph A["Nginx 1안: 비특권 권장"]
+    S1["Service: 80"] --> N1["Pod: 8080 / unprivileged image"]
+    SCC1["restricted-v2 / UID 비root"] --> N1
+  end
+  subgraph B["Nginx 2안: 실습용 권한 예외"]
+    S2["Service: 80"] --> N2["Pod: 80 / 일반 이미지"]
+    SA["nginx-sa"] --> SCC2["anyuid / 실제 UID 0"]
+    SCC2 --> N2
+  end
+  RHCOS["RHCOS 내부 curl"] --> S1
+  RHCOS --> S2

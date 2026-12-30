@@ -13,6 +13,8 @@
 | [네트워크 목차](Network/README.md) | [Docker 목차](Docker/README.md) | [Kubernetes 목차](Kubernetes/README.md) | [AWS 목차](AWS/README.md) | [Terraform 목차](Terraform/README.md) | [Azure 목차](Azure/README.md) | [OpenStack 목차](OpenStack/README.md) |
 | IP·DNS·라우팅·SSH·패킷 분석 | 이미지·Dockerfile·Volume·Compose | 구축·Pod·Service·배포·RBAC | IAM·EC2·S3·VPC·연결 오류 | IaC·Provider·Local File·State | Entra ID·RBAC·리소스 그룹·VNet | Packstack·Neutron·OVN·Jenkins |
 
+**가상화·플랫폼:** [KubeVirt 목차](KubeVirt/README.md) · [OpenShift 목차](OpenShift/README.md)
+
 **날짜별 기록은 실습 원본**, **분야별 폴더는 주제별 학습 목차**다. 분야별 목차에서 관련 날짜의 문서와 예제로 이동한다.
 여러 분야가 섞인 실습은 각 목차에서 같은 원본의 관련 절을 안내한다.
 
@@ -76,6 +78,8 @@
 | 2026-12-22 | [Kubernetes NetworkPolicy](2026-12-22/Kubernetes/실습.md) | Namespace 라벨·default deny·Pod/Namespace selector·curl 차단 및 허용 검증 |
 | 2026-12-24 | [KubeVirt 3노드·NFS CSI·CDI](2026-12-24/Kubernetes/실습.md) | kubeadm·Calico·NFS·KVM 미지원/QEMU·CirrOS·Helm·SC·Fedora OS 디스크 import 시작 |
 | 2026-12-28 | [KubeVirt 운영·Live Migration](2026-12-28/Kubernetes/실습.md) | VMware NAT/ARP/DNS 복구·CDI NFS 권한·Fedora/Ubuntu RWX 디스크·VM CPU 스케줄링·NodePort·CirrOS/Ubuntu live migration |
+| 2026-12-29 | [날짜별 목차](2026-12-29/README.md) · [KubeVirt](2026-12-29/KubeVirt/실습.md) · [OpenShift](2026-12-29/OpenShift/실습.md) | Multus·NAD·Manager·Alpine DV/VM, VMware SNO 설치·DNS/CIDR 설계 |
+| 2026-12-30 | [날짜별 목차](2026-12-30/README.md) · [OpenShift](2026-12-30/OpenShift/실습.md) | SNO Ready·oc/kubeconfig·DNS/hosts·Greeter Route·Developer·Nginx SCC 비교 |
 
 9월 21일 Kubernetes 내용은 기존 9월 18일 문서의 관련 항목에 병합했다. 날짜별 중복 문서를 만들지 않고 기존 실행 기록과 추가 확인 절차를 구분한다.
 
